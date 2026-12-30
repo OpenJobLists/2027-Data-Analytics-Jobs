@@ -8,7 +8,7 @@
   </a>
 </p>
 
-[Back to 2027 US Data Science & Analytics Jobs](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:25 UTC*
+[Back to 2027 US Data Science & Analytics Jobs](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:34 UTC*
 
 ---
 
@@ -20,7 +20,7 @@
 | <strong>Jerry.ai</strong> | Senior Data Scientist (growth-stage startup) | New York, NY +1 (Remote) | $160k–$190k | <a href="https://jobs.ashbyhq.com/Jerry.ai/c6d08f7f-331b-4e1a-987c-a5e7f34f0144/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 22d |
 | <strong>Jerry.ai</strong> | Staff Data Scientist (growth-stage startup) | New York, NY +1 (Remote) | $200k–$230k | <a href="https://jobs.ashbyhq.com/Jerry.ai/73a77834-3613-47c0-b9fd-915da114a969/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 22d |
 | <strong>Lambda</strong> | VP, AI Factory Construction | Remote, US | $400k–$500k | <a href="https://jobs.ashbyhq.com/Lambda/10753395-8e62-4a5b-9f64-21e2dbfb0834/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 23d |
-| <strong>Gamechanger</strong> | Staff Data Engineer | Remote, US | $193k–$210k | <a href="https://jobs.ashbyhq.com/gamechanger/d77c6c9e-4016-44d2-a6bd-91e3f9c8ac51/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 25d |
+| <strong>Gamechanger</strong> | Staff Data Engineer | Remote, US | $193k–$210k | <a href="https://jobs.ashbyhq.com/gamechanger/d77c6c9e-4016-44d2-a6bd-91e3f9c8ac51/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 26d |
 | <strong>Clera</strong> | Data Scientist | New York, NY (Remote) | - | <a href="https://jobs.ashbyhq.com/Clera/3119549b-869d-4591-bb75-96c55aedb916/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 27d |
 | <strong>Lambda</strong> | Senior Cost Analyst | Remote, US | $153k–$204k | <a href="https://jobs.ashbyhq.com/Lambda/d7ddaaf7-ec33-4fb0-ad7f-a165f7a9496d/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 30d |
 | <strong>Lambda</strong> | Director, EHS, Community & Sustainability | Remote, US | $204k–$272k | <a href="https://jobs.ashbyhq.com/Lambda/445d8104-0fc5-4fbd-befb-26b29058506a/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 33d |
