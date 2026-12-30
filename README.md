@@ -1,7 +1,7 @@
 # 2027 US Data Science & Analytics Jobs
 
 <p align="center">
-  <img src="https://img.shields.io/badge/143%20US%20Jobs-2563EB?style=for-the-badge" alt="143 US Jobs">
+  <img src="https://img.shields.io/badge/146%20US%20Jobs-2563EB?style=for-the-badge" alt="146 US Jobs">
   <img src="https://img.shields.io/badge/Updated-2026--12--30-10B981?style=for-the-badge" alt="Updated 2026-12-30">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-Data-Analytics-Jobs&utm_source=github&utm_medium=readme_badge&utm_campaign=2027-Data-Analytics-Jobs">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
@@ -11,12 +11,12 @@
   </a>
 </p>
 
-Daily updated list of US Data Analyst, Data Scientist, Business Intelligence, and Analytics Engineering openings. Every link points directly to the employer's application portal. Listings are synced every 12 hours (last synced: 2026-12-30 18:25 UTC) and filtered to US-eligible roles posted within the last 120 days.
+Daily updated list of US Data Analyst, Data Scientist, Business Intelligence, and Analytics Engineering openings. Every link points directly to the employer's application portal. Listings are synced every 12 hours (last synced: 2026-12-30 18:34 UTC) and filtered to US-eligible roles posted within the last 120 days.
 
 ### Browse US Positions
 
-- [All US Openings](README.md) (143 active: [Featured Employers](#featured-employers), [All Companies](#all-companies))
-- [Internships](INTERNSHIPS.md) (3 active)
+- [All US Openings](README.md) (146 active: [Featured Employers](#featured-employers), [All Companies](#all-companies))
+- [Internships](INTERNSHIPS.md) (5 active)
 - [New Grad & Entry-Level](NEW_GRAD.md) (3 active)
 - [Remote (US)](REMOTE.md) (23 active)
 - [Closed & Archived](ARCHIVE.md) (0 archived)
@@ -85,8 +85,8 @@ Daily updated list of US Data Analyst, Data Scientist, Business Intelligence, an
 | <strong>Grassroots Analytics</strong> | Senior Data Engineer | Washington | - | <a href="https://job-boards.greenhouse.io/grassrootsanalytics/jobs/4734431006"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 23d |
 | <strong>Lambda</strong> | Senior HPC Systems Architect | San Jose, CA +1 | $296k–$395k | <a href="https://jobs.ashbyhq.com/Lambda/ca617948-e0eb-46fc-afef-fbd91f5cb1a1/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 23d |
 | <strong>Lambda</strong> | VP, AI Factory Construction | Remote, US | $400k–$500k | <a href="https://jobs.ashbyhq.com/Lambda/10753395-8e62-4a5b-9f64-21e2dbfb0834/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 23d |
-| <strong>Gamechanger</strong> | Staff Data Engineer | Remote, US | $193k–$210k | <a href="https://jobs.ashbyhq.com/gamechanger/d77c6c9e-4016-44d2-a6bd-91e3f9c8ac51/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 25d |
 | <strong>Parallel</strong> | GTM Data Engineer | San Francisco, CA +3 | $200k–$250k | <a href="https://jobs.ashbyhq.com/parallel/b73a7d23-9901-4c28-aefc-67bca23e88e1/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 25d |
+| <strong>Gamechanger</strong> | Staff Data Engineer | Remote, US | $193k–$210k | <a href="https://jobs.ashbyhq.com/gamechanger/d77c6c9e-4016-44d2-a6bd-91e3f9c8ac51/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 26d |
 | <strong>Clera</strong> | Data Scientist | New York, NY (Remote) | - | <a href="https://jobs.ashbyhq.com/Clera/3119549b-869d-4591-bb75-96c55aedb916/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 27d |
 | <strong>E Source</strong> | Remote Sensing & Geospatial Data Scientist (Levels II-IV) | United States | - | <a href="https://jobs.ashbyhq.com/e-source/d47f0e6d-afc5-4485-95b6-90ec664546c7/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 27d |
 | <strong>Gimlet</strong> | Senior Data Center Technician | Oklahoma City, OK | $80k–$125k | <a href="https://jobs.ashbyhq.com/gimlet/3e43d9c8-7e22-47a5-98c4-6e384e2e4ed8/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 27d |
@@ -117,6 +117,7 @@ Daily updated list of US Data Analyst, Data Scientist, Business Intelligence, an
 | <strong>Baseten</strong> | Sales Analytics Engineer | San Francisco, CA | $200k–$255k | <a href="https://jobs.ashbyhq.com/baseten/68401d04-ff32-492e-9258-2b32c5507c06/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 44d |
 | <strong>Fluidstack</strong> | Network Operator | New Lebanon, IN | $140k–$200k | <a href="https://jobs.ashbyhq.com/fluidstack/f0256ec7-0405-49c5-a6ec-c9657f2c4252/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 44d |
 | <strong>Lambda</strong> | Engineering Manager, Kubernetes Platform (LKS) | San Francisco, CA +2 | $297k–$440k | <a href="https://jobs.ashbyhq.com/Lambda/b8e2ee33-2a7c-4fce-9908-688bfb05b297/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 46d |
+| <strong>Syntax</strong> | Index Analyst Intern (Summer 2027) | New York, NY | $25 | <a href="https://jobs.lever.co/syntax/75c16db8-4cfd-4d7c-98b0-c9153e2034fe"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 46d |
 | <strong>Lambda</strong> | Senior Storage Engineer | San Jose, CA +2 | $250k–$370k | <a href="https://jobs.ashbyhq.com/Lambda/afc20b2c-92c5-4f3e-9284-82eba19b4738/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 47d |
 | <strong>Mindrobotics</strong> | Head of Robotics Data Acquisition & Strategy | Palo Alto, CA | - | <a href="https://jobs.ashbyhq.com/mindrobotics/fdd6389a-cf43-449c-8ebf-a2279449d6ab/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 47d |
 | <strong>Eliseai</strong> | Lead Economist \| Housing | New York, NY | - | <a href="https://jobs.ashbyhq.com/EliseAI/38b2f3a1-eab3-4f90-8f3c-69dab34ac6b5/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 50d |
@@ -137,6 +138,7 @@ Daily updated list of US Data Analyst, Data Scientist, Business Intelligence, an
 | <strong>Crusoe</strong> | Data Scientist, Analytics | San Francisco, CA | - | <a href="https://jobs.ashbyhq.com/Crusoe/ef99c43f-8aef-495c-84e7-36663cd73369/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 64d |
 | <strong>Fluidstack</strong> | Facility Operator | River Bend, LA +4 | $140k–$200k | <a href="https://jobs.ashbyhq.com/fluidstack/308cb919-77e4-402d-a561-15edf25933fe/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 64d |
 | <strong>Hive Financial Systems</strong> | Analytics Internship 2027 | Atlanta, GA | - | <a href="https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5277475007"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 64d |
+| <strong>Stradaeducation</strong> | Strada Education Foundation Internship: Clear Outcomes and Data Science Intern | Washington, DC | $23/hr | <a href="https://jobs.lever.co/stradaeducation/d8109e92-5156-48e2-879f-c9ea299e971b"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 64d |
 | <strong>Lambda</strong> | Data Center Operations System Engineer II (Plano, TX) | Dallas, TX | $89k–$119k | <a href="https://jobs.ashbyhq.com/Lambda/a467c9e6-fa5f-45eb-af15-355247650efc/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 67d |
 | <strong>Lambda</strong> | Data Center Operations System Engineer III (Plano, TX) | Dallas, TX | $109k–$145k | <a href="https://jobs.ashbyhq.com/Lambda/ea88daf6-6a0b-4189-a393-a6cc71eb647d/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 67d |
 | <strong>Cuspai</strong> | Data Engineer | Berlin, DE | - | <a href="https://jobs.ashbyhq.com/cuspai/bf41aa7b-0f08-439f-8985-4baecbcee3bb/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 68d |
@@ -183,6 +185,7 @@ Daily updated list of US Data Analyst, Data Scientist, Business Intelligence, an
 | <strong>Lambda</strong> | Staff HPC Network Architect | San Jose, CA +1 | $284k–$420k | <a href="https://jobs.ashbyhq.com/Lambda/efe606d6-eaa2-4e0a-a204-38002ae68818/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 106d |
 | <strong>Lambda</strong> | Staff HPC Systems Architect | San Jose, CA +2 | $314k–$465k | <a href="https://jobs.ashbyhq.com/Lambda/614dc105-61e2-4f78-827f-05f145211125/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 106d |
 | <strong>Fluidstack</strong> | Energy Marshal, Multi-Site | Austin, TX (Remote) | $199k–$247k | <a href="https://jobs.ashbyhq.com/fluidstack/08339221-b5e8-4659-a7a2-9252a0b50e50/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 107d |
+| <strong>Planettechnologies</strong> | Data Scientist | Washington, DC | - | <a href="https://jobs.lever.co/planettechnologies/66a668f3-d524-43e5-a37b-b8ed485c0854"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 112d |
 | <strong>Batoncorporation</strong> | Staff Data Scientist - Growth & Marketing ($400k - $500k) | New York, NY | $400k–$500k | <a href="https://jobs.ashbyhq.com/batoncorporation/9200468c-0428-434b-a4fa-0a4481ab4339/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 113d |
 | <strong>Lambda</strong> | Construction Administrator | San Jose, CA | $155k–$207k | <a href="https://jobs.ashbyhq.com/Lambda/f0618d06-8659-4f87-b1f2-a6a3926b467f/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 116d |
 | <strong>Close</strong> | Full Stack Data Analyst - GTM (USA Only, 100% Remote) | Remote, US | - | <a href="https://jobs.ashbyhq.com/Close/26b8da1b-702b-4e8e-a485-7b1ba79203fd/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 117d |
